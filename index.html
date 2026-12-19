@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume - Student Name</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://jquery.com"></script>
+</head>
+<body>
+    <header>
+        <h1>Student Portfolio</h1>
+        <nav>
+            <a href="index.html" class="active">Resume</a>
+            <a href="biodata.html">Bio-Data</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Career Objective</h2>
+        <p>To secure a challenging position in a reputable organization to expand my learnings, knowledge, and skills in Computer Science and Web Technologies.</p>
+
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Percentage / CGPA</th>
+            </tr>
+            <tr>
+                <td>B.E. in Computer Science</td>
+                <td>Brindavan College of Engineering</td>
+                <td>2027</td>
+                <td>8.8 CGPA</td>
+            </tr>
+            <tr>
+                <td>12th / PUC</td>
+                <td>State Board PU College</td>
+                <td>2023</td>
+                <td>91%</td>
+            </tr>
+            <tr>
+                <td>10th / SSLC</td>
+                <td> PVP Govt High School</td>
+                <td>2021</td>
+                <td>88%</td>
+            </tr>
+        </table>
+
+        <h2>Technical Skills</h2>
+        <ul>
+            <li><strong>Languages:</strong> C, C++, Java, Python</li>
+            <li><strong>Web Technologies:</strong> HTML5, CSS, JavaScript</li>
+            <li><strong>Database:</strong> MySQL</li>
+        </ul>
+
+        <h2>Projects</h2>
+        <p><strong>Library Management System:</strong> Designed a relational database and web interface to track book inventory and student issue logs.</p>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+            $(".container").hide().fadeIn(800);
+        });
+    </script>
+</body>
+</html>
